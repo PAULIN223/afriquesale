@@ -26,6 +26,10 @@ Route::get('/image-proxy', [ImageProxyController::class, 'show'])->name('image.p
 // SEO
 Route::get('/robots.txt',  [SeoController::class, 'robots'])->name('robots');
 Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->name('sitemap');
+Route::get('/sitemap-main.xml', [SeoController::class, 'sitemapMain'])->name('sitemap.main');
+Route::get('/sitemap-products-{page}.xml', [SeoController::class, 'sitemapProducts'])
+    ->whereNumber('page')
+    ->name('sitemap.products');
 
 // Public shop routes — accessibles à tous (admin peut voir la boutique)
 Route::get('/', [HomeController::class, 'index'])->name('home');
