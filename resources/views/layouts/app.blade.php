@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="E_jigA3SsM0bo0qpA64vvbIoZ-CAVMKMu-A-NaxkzB8" />
     @php
         $pageTitle       = trim($__env->yieldContent('title', 'AfricSales - Marketplace Africaine'));
         $pageDescription = trim($__env->yieldContent('description', "AfricSales - La meilleure marketplace d'Afrique. Produits de qualité livrés chez vous."));
